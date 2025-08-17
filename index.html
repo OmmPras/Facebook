@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Clone-1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Facebook</h1>
+    </div>
+    <div class="container">
+        <div class="content">
+            <div class="home"></div>
+            <div class="notifcation"></div>
+            <div class="reel"></div>
+        </div>
+        <div class="left-sidebar">
+            <h3>Profile</h3>
+            <p><strong>Name: </strong> John Doe</p>
+            <p><strong>Status: </strong> Feeling happy</p>
+        </div>
+
+        <div class="main-content">
+            <div class="create-post">
+                <h3>Create Post</h3>
+                <textarea id="postText" rows="3" placeholder="What's on your mind?"></textarea><br/>
+                <button onclick="addPost()">Post</button>
+            </div>
+
+            <div id="postArea">
+                <!-- Posts will be added here -->
+            </div>
+        </div>
+
+        <div class="right-sidebar">
+            <h3>Friends</h3>
+            <ul>
+                <li>Jane Smith</li>
+                <li>Mike Johnson</li>
+                <li>Alice Brown</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
